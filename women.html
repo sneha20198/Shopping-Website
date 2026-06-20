@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+     <script src="js/bootstrap.bundle.min.js"></script>
+     <link rel="stylesheet" href="women.css">
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+  <div class="container">
+    <!-- Logo / Brand -->
+    <a class="navbar-brand" href="#">
+Cara <img src="assests/799106_17710-NRKWZU.jpg" alt="logo" style="height:40px;">
+    </a>
+
+    <!-- Mobile toggle button -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navbar links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="women.html">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">
+            <button class="cart-btn"><i class="bi bi-cart2"></i></button>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <div class="container-fluid">
+  <div class="row">
+    
+    <!-- Sidebar Filters -->
+    <div class="col-md-3 sidebar p-3">
+      <div class="filter-header mb-2">
+        <h5 class="mb-0">Filters</h5>
+        <button class="btn btn-link p-0" id="clearAll">CLEAR ALL</button>
+      </div>
+      <hr>
+      
+      <h6>Categories</h6>
+      <input type="text" id="categorySearch" class="form-control form-control-sm mb-2" placeholder="Search category...">
+      <div id="categoryList">
+        <div><input type="checkbox" class="filter-checkbox" value="dresses">Dresses</div>
+        <div><input type="checkbox" class="filter-checkbox" value="jeans"> Jeans</div>
+        <div><input type="checkbox" class="filter-checkbox" value="tops"> Tops</div>
+        <div><input type="checkbox" class="filter-checkbox" value="shirts"> Shirts</div>
+        <div><input type="checkbox" class="filter-checkbox" value="tracksuit"> Tracksuit</div>
+      </div> 
+       <hr>
+      
+      <h6>Price</h6>
+      <input type="range" id="priceRange" min="0" max="2000" value="2000" class="form-range">
+      <div>Max Price: <span id="priceValue">2000</span></div>
+    </div>
+    
+    <!-- Product Grid -->
+    <div class="col-md-9 p-3">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h5 class="mb-0">Womens Western Wear</h5>
+        <select class="form-select form-select-sm" style="width: 200px;">
+          <option>Sort by: Recommended</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+      <div class="row" id="productGrid">
+        
+        <!-- Product Cards -->
+        <div class="col-md-4 product-card" data-category="dresses" data-price="985">
+          <img src="assests/dress.jpg" class="product-img">
+          <div class="product-title">women fit and flare Midi dress</div>
+          <div class="product-price">Rs. 985</div>
+        </div>
+        <div class="col-md-4 product-card" data-category="dresses" data-price="985">
+          <img src="assests/dress.jpg" class="product-img">
+          <div class="product-title">women fit and flare Midi dress</div>
+          <div class="product-price">Rs. 985</div>
+        </div>
+        <div class="col-md-4 product-card" data-category="dresses" data-price="985">
+          <img src="assests/dress3.webp" class="product-img">
+          <div class="product-title">women fit and flare Midi dress</div>
+          <div class="product-price">Rs. 881</div>
+        </div>
+
+        <div class="col-md-4 product-card" data-category="jeans" data-price="698">
+          <img src="assests/jeans.webp" class="product-img">
+          <div class="product-title">Women Baggy Jeans</div>
+          <div class="product-price">Rs. 698 <span class="product-oldprice">Rs. 2899</span> <span class="discount">(Rs. 2201 OFF)</span></div>
+        </div>
+        <div class="col-md-4 product-card" data-category="jeans" data-price="698">
+          <img src="assests/jeans2.jpg" class="product-img">
+          <div class="product-title">Women Baggy Jeans</div>
+          <div class="product-price">Rs. 698 <span class="product-oldprice">Rs. 2899</span> <span class="discount">(Rs. 2201 OFF)</span></div>
+        </div>
+        <div class="col-md-4 product-card" data-category="jeans" data-price="698">
+          <img src="assests/jeans4.webp" class="product-img">
+          <div class="product-title">Women Baggy Jeans</div>
+          <div class="product-price">Rs. 698 <span class="product-oldprice">Rs. 2899</span> <span class="discount">(Rs. 2201 OFF)</span></div>
+        </div>
+        <div class="col-md-4 product-card" data-category="shirts" data-price="372">
+          <img src="assests/shirt1.jpg" class="product-img">
+          <div class="product-title">women Stripped shirt</div>
+          <div class="product-price">Rs. 372 <span class="product-oldprice">Rs. 1499</span> <span class="discount">(Rs. 1127 OFF)</span></div>
+        </div>
+
+        <div class="col-md-4 product-card" data-category="tops" data-price="769">
+          <img src="assests/tops.webp" class="product-img">
+          <div class="product-title">polka dit tops</div>
+          <div class="product-price">Rs. 769 <span class="product-oldprice">Rs. 2199</span> <span class="discount">(65% OFF)</span></div>
+        </div>
+
+        <div class="col-md-4 product-card" data-category="dresses" data-price="1257">
+          <img src="assests/dress2.jpg" class="product-img">
+          <div class="product-title">white hearted Midi dress</div>
+          <div class="product-price">Rs. 1257 <span class="product-oldprice">Rs. 3699</span> <span class="discount">(66% OFF)</span></div>
+        </div>
+         </div>
+    </div>
+    
+  </div>
+</div>
+
+<script>
+const checkboxes = document.querySelectorAll('.filter-checkbox');
+  const products = document.querySelectorAll('.product-card');
+  const priceRange = document.getElementById('priceRange');
+  const priceValue = document.getElementById('priceValue');
+  const clearAllBtn = document.getElementById('clearAll');
+  const categorySearch = document.getElementById('categorySearch');
+  const categoryList = document.getElementById('categoryList');
+
+  // Update max price display
+  priceRange.addEventListener('input', function() {
+    priceValue.textContent = this.value;
+    filterProducts();
+  });
+
+  // Filter when any checkbox changes
+  checkboxes.forEach(cb => {
+    cb.addEventListener('change', filterProducts);
+  });
+  clearAllBtn.addEventListener('click', () => {
+    checkboxes.forEach(cb => cb.checked = false);
+    priceRange.value = 2000;
+    priceValue.textContent = 2000;
+    filterProducts();
+  });
+
+  // Live search inside categories
+  categorySearch.addEventListener('input', function() {
+    const searchText = this.value.toLowerCase();
+    Array.from(categoryList.children).forEach(div => {
+      div.style.display = div.textContent.toLowerCase().includes(searchText) ? '' : 'none';
+    });
+  });
+  function filterProducts() {
+    const selectedCategories = Array.from(checkboxes)
+      .filter(cb => cb.checked)
+      .map(cb => cb.value);
+    const maxPrice = parseInt(priceRange.value);
+
+    products.forEach(product => {
+      const category = product.getAttribute('data-category');
+      const price = parseInt(product.getAttribute('data-price'));
+      
+      const matchCategory = selectedCategories.length === 0 || selectedCategories.includes(category);
+      const matchPrice = price <= maxPrice;
+      
+      product.style.display = (matchCategory && matchPrice) ? '' : 'none';
+    });
+  }
+  </script>
+    
+</body>
+</html>

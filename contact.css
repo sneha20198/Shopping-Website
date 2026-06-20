@@ -1,0 +1,134 @@
+.navbar {
+      background-color: #f0d0d3; /* Exact pink from uploaded image */
+    }
+    .navbar-brand {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .nav-link.active {
+      color: #008080 !important; /* teal highlight */
+      border-bottom: 2px solid #008080;
+    }
+    .nav-link {
+      color: #000 !important; /* ensure dark links for contrast */
+    }
+    .talk-section {
+      background: url('assests/2149392740.jpg') no-repeat center center;
+      background-size: cover;
+      width: 100%;
+      min-height: 300px; /* adjust height as you like */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: black;
+    }
+    .talk-section h1 {
+      font-weight: bold;
+    }
+    .contact-section {
+      background: linear-gradient(to right, 
+                  rgba(255, 192, 203, 0.4) 0%, 
+                  rgba(255, 255, 255, 1) 20%, 
+                  rgba(255, 255, 255, 1) 80%, 
+                  rgba(255, 192, 203, 0.4) 100%);
+      padding: 60px 0;
+    }
+    .contact-info h5 {
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+    .contact-info p {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+    .contact-icon {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #333;
+    }
+    iframe {
+      border: 0;
+      width: 100%;
+      height: 300px;
+      border-radius: 8px;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+    .message-section {
+      background: linear-gradient(to right, 
+                  rgba(255, 192, 203, 0.4) 0%, 
+                  rgba(255, 255, 255, 1) 20%, 
+                  rgba(255, 255, 255, 1) 80%, 
+                  rgba(255, 192, 203, 0.4) 100%);
+      padding: 60px 0;
+    }
+    .contact-card img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-right: 15px;
+    }
+    .contact-card {
+      display: flex;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    .contact-card h6 {
+      margin: 0;
+      font-weight: bold;
+    }
+    .contact-card p {
+      margin: 0;
+      font-size: 14px;
+    }
+    
+     .newsletter {
+      background-color: #0d274d;
+      color: white;
+      padding: 40px 0;
+    }
+    .newsletter input {
+      border: none;
+      height: 50px;
+    }
+    .newsletter button {
+      height: 50px;
+    }
+    .footer-logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .footer a {
+      text-decoration: none;
+      color: inherit;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .social-icons a {
+      margin-right: 10px;
+      font-size: 1.2rem;
+    }
+    .payment-icons img {
+      height: 30px;
+      margin-right: 10px;
+    } 
+    .cart-btn {
+  background-color: #ffe1e9;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #ff6f91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #ffccd9;
+}
+     

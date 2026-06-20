@@ -1,0 +1,60 @@
+ .date-large {
+      font-size: 4rem;
+      font-weight: 700;
+      color: rgba(0,0,0,0.05);
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 0;
+    }
+    .blog-card {
+      position: relative;
+      margin-bottom: 4rem;
+    }
+    .blog-content {
+      position: relative;
+      z-index: 1;
+    }
+    .blog-image img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+    .navbar {
+      background-color: #f0d0d3; /* Exact pink from uploaded image */
+    }
+    .navbar-brand {
+      font-family: 'Brush Script MT', cursive;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    .nav-link.active {
+      color: #008080 !important; /* teal highlight */
+      border-bottom: 2px solid #008080;
+    }
+    .nav-link {
+      color: #000 !important; /* ensure dark links for contrast */
+    }
+    .couler{
+    background: linear-gradient(to right, 
+                  rgba(255, 192, 203, 0.4) 0%, 
+                  rgba(255, 255, 255, 1) 20%, 
+                  rgba(255, 255, 255, 1) 80%, 
+                  rgba(255, 192, 203, 0.4) 100%);
+    }
+    .cart-btn {
+  background-color: #ffe1e9;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #ff6f91;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.cart-btn:hover {
+  background-color: #ffccd9;
+}
